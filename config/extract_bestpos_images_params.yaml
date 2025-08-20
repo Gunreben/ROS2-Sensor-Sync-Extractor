@@ -1,0 +1,11 @@
+
+bestpos_image_joiner:
+  ros__parameters:
+    output_dir: /tmp/tractor_bestpos_join
+    image_topic: /zed/zed_node/left_raw/image_raw_color/compressed
+    bestpos_topic: /novatel/oem7/bestpos
+    pair_window_sec: 0.05     # +/- 50 ms tolerance
+    image_format: jpg         # 'jpg' or 'png'
+    max_image_buffer: 1500    # increase if camera is high FPS
+    use_wall_clock: false     # use ROS simulated time with --clock
+    save_all_images: false    # set true to keep every image regardless of pairing
